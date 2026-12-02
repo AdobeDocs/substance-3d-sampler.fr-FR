@@ -2,9 +2,9 @@
 description: Consultez les notes de mise à jour de Substance 3D Sampler version 6.1 pour en savoir plus sur les nouvelles fonctionnalités, les améliorations et les améliorations de workflow.
 title: Version 6.1
 hold: true
-source-git-commit: 99bb504f8dd5c485bf0d208a85cc3825d186c55f
+source-git-commit: c2edde227b7c2220f21c20e865f5d8291c3b7a62
 workflow-type: tm+mt
-source-wordcount: '1167'
+source-wordcount: '1406'
 ht-degree: 0%
 ---
 
@@ -22,7 +22,7 @@ Les principales nouveautés sont les suivantes :
 
 Bénéficiez d’une expérience plus rapide et plus réactive dans Sampler. Le nouveau **mode Performances** réunit tous les paramètres susceptibles de ralentir votre workflow : les limites de résolution, les ombres, la qualité du displacement et le traçage de chemin. Désactivez les fonctionnalités dont vous n’avez pas besoin pour améliorer les performances et la réactivité.
 
-Plus d&#39;informations [*ici*](https://www.adobe.com/go/substance-3d-sampler-6.1-performance-mode_fr)
+Plus d&#39;informations [*ici*](https://www.adobe.com/go/substance-3d-sampler-6.1-performance-mode)
 
 ![](../assets/v6.1/6_1-Performance_Mode.png)
 
@@ -30,7 +30,7 @@ Plus d&#39;informations [*ici*](https://www.adobe.com/go/substance-3d-sampler-6.
 
 Si votre matériel est inférieur à la [spécification minimale](../getting-started/system-requirements.md), Sampler s&#39;ajuste désormais automatiquement pour assurer la stabilité. Les fonctions les plus susceptibles de ralentir les choses ou de provoquer un crash sont automatiquement désactivées.
 
-Plus d&#39;informations [*ici*](https://www.adobe.com/go/substance-3d-sampler-6.1-low-specs-mode_fr)
+Plus d&#39;informations [*ici*](https://www.adobe.com/go/substance-3d-sampler-6.1-low-specs-mode)
 
 ![](../assets/v6.1/6_1-Checked.png)
 
@@ -40,9 +40,12 @@ Plus d&#39;informations [*ici*](https://www.adobe.com/go/substance-3d-sampler-6.
 
 ## Ajouté
 
+* &amp;lbrack ; vue 3D&amp;rbrack ; Mettre à jour les maillages intégrés avec des versions subdivisées
 * &amp;lbrack ; Application&amp;rbrack ; Nouvelle façon de signaler les avertissements de configuration matérielle minimale requise
 * &amp;lbrack ;Captis&amp;rbrack ; Ajouter une option pour choisir entre 4 et 8 angles de polarisation
+* &amp;lbrack ;Captis&amp;rbrack ; Détecte les périphériques Captis déconnectés
 * &amp;lbrack ; Captis&amp;rbrack ; Nouvelle action rapide Captis
+* &amp;lbrack ; Content&amp;rbrack ; Mettre à jour la ressource de démarrage de broderie et les ressources de maillage
 * &amp;lbrack ;Export&amp;rbrack ; Signale correctement les échecs d&#39;exportation à l&#39;utilisateur
 * &amp;lbrack ;Export&amp;rbrack ; Update Unreal Moteur 4 export preset (renommé Unreal Moteur 5)
 * &amp;lbrack ; Performance&amp;rbrack ; La création de ressources à partir du fichier est désormais asynchrone
@@ -58,19 +61,27 @@ Plus d&#39;informations [*ici*](https://www.adobe.com/go/substance-3d-sampler-6.
 ## Fixe
 
 * &amp;lbrack ; vue 3D&amp;rbrack ; Corriger immédiatement le Décalage des UV et la rotation, supprimer l&#39;échelle normale pour l&#39;OpenPBR
+* &amp;lbrack ; vue 3D&amp;rbrack ; Correction du rendu de viewport Hydra sous Linux
 * &amp;lbrack ;vue 3D&amp;rbrack ; Empêcher un crash en s&#39;assurant qu&#39;aucune modification de scène ne se produit pendant la suppression du viewport
 * &amp;lbrack ;vue 3D&amp;rbrack ; Supprimez correctement les informations de displacement (height) lors de la modification de l&#39;actif affiché
 * &amp;lbrack ;vue 3D&amp;rbrack ; Mettre correctement à jour le document lors de la suppression du maillage
+* &amp;lbrack ;Analytics&amp;rbrack ; Empêcher les crashs lorsque le SDK Analytics ne parvient pas à s&#39;initialiser
 * &amp;lbrack ; Application&amp;rbrack ; Garantir que la surface reste active lors du calcul des informations de débogage du filtre dynamique
 * &amp;lbrack ; Application&amp;rbrack ; Corriger le crash à la sortie de la Scène
 * &amp;lbrack ;Application&amp;rbrack ; Corriger un crash potentiel lors de la suppression d&#39;un actif pendant l&#39;arrêt du service de base de données d&#39;actifs
-* &amp;lbrack ;Application&amp;rbrack ; Sécuriser le thread des informations de débogage du cache pour empêcher un crash
+* &amp;lbrack ; Application&amp;rbrack ; Correction des durées de vie de la ressource d&#39;arrêt Eclair et du producteur
+* &amp;lbrack ; Application&amp;rbrack ; Durcir Qt et les chemins d&#39;arrêt de l&#39;application
+* &amp;lbrack ; Application&amp;rbrack ; Améliorer la détection des spécifications inférieures au minimum grâce à la RAM et aux marges de sécurité VRAM
+* &amp;lbrack ;Application&amp;rbrack ; Maintenir le moteur de rendu par lots actif pendant que les demandes de cache en attente sont terminées
+* &amp;lbrack ;Application&amp;rbrack ; Empêcher les crashs causés par l&#39;accès simultané à la structure de Substance
 * &amp;lbrack ;Application&amp;rbrack ; Empêcher un crash en testant que le nœud n&#39;est pas nul avant d&#39;y accéder
 * &amp;lbrack ; Application&amp;rbrack ; Empêcher un crash causé par l&#39;accès au premier élément d&#39;un vecteur vide
 * &amp;lbrack ;Application&amp;rbrack ; Empêcher un crash dans invalidateVisibleIfs
 * &amp;lbrack ;Application&amp;rbrack ; Empêcher un crash lors de la création d&#39;actifs pendant l&#39;arrêt du service de base de données
 * &amp;lbrack ; Application&amp;rbrack ; Empêcher la condition de course à la sortie
+* &amp;lbrack ;Application&amp;rbrack ; Sécuriser le thread des informations de débogage du cache pour empêcher un crash
 * &amp;lbrack ; Assets&amp;rbrack ; Assurez-vous que les ressources sont correctement sécurisées derrière le bon verrou
+* &amp;lbrack ; Assets&amp;rbrack ; Mettre à jour les modèles de collection d&#39;arborescence sur le thread principal
 * &amp;lbrack ; Captis&amp;rbrack ; Bogue avec valeur d&#39;intensité en mode manuel
 * &amp;lbrack ; Captis&amp;rbrack ; Empêcher l&#39;utilisateur de sélectionner une zone plus grande que celle autorisée par le back-end
 * &amp;lbrack ; Channel Settings&amp;rbrack ; Double occurrence de SpecularColor dans ASM
@@ -96,9 +107,14 @@ Plus d&#39;informations [*ici*](https://www.adobe.com/go/substance-3d-sampler-6.
 * &amp;lbrack ; Layers&amp;rbrack ; Crash lors de l&#39;aplatissement d&#39;un tampon de Clone sur quelque chose
 * &amp;lbrack ; Layers&amp;rbrack ; L&#39;insertion d&#39;un générateur directement sur la pile définit désormais correctement les réglages et le nom du nœud
 * &amp;lbrack ; Layers&amp;rbrack ; L&#39;insertion d&#39;un générateur avec Remplir correctement affiche la texture dans le sélecteur
+* &amp;lbrack ; Layers&amp;rbrack ; Empêcher un crash lors de la modification de la cible d&#39;un remplissage pendant le dessin
+* &amp;lbrack ; Layers&amp;rbrack ; Actualise le panneau des propriétés lors du changement de matériau au sein d&#39;un projet
 * &amp;lbrack ; Localization&amp;rbrack ; Fix Chinese charset compliance to GB18030
+* &amp;lbrack ; Taille physique&amp;rbrack ; Désactiver l&#39;échelle physique lorsque la taille physique est désactivée
+* &amp;lbrack ; Taille physique&amp;rbrack ; Conserver la taille de taille physique et d&#39;entrée modifiable lors du remplissage
 * &amp;lbrack ;Project&amp;rbrack ; Crash lors de l&#39;enregistrement après avoir peint sur un tampon de Clone
 * &amp;lbrack ;Project&amp;rbrack ; Vérifiez que les noms de session et de projet sont réellement enregistrés
+* &amp;lbrack ;Project&amp;rbrack ; Conserver le projet marqué comme modifié lorsque des modifications sont effectuées pendant un enregistrement
 * &amp;lbrack ;Project&amp;rbrack ; Empêcher un crash lors de l&#39;enregistrement d&#39;un arbre
 * &amp;lbrack ;Project&amp;rbrack ; La restauration d&#39;un projet corrompu à partir de la base de données est de retour
 * &amp;lbrack ; Actions rapides&amp;rbrack ; Affiche la fenêtre contextuelle de sélection d&#39;image lorsqu&#39;il n&#39;y a aucune image dans la pile
@@ -109,10 +125,13 @@ Plus d&#39;informations [*ici*](https://www.adobe.com/go/substance-3d-sampler-6.
 * &amp;lbrack ; Rendering&amp;rbrack ; Fix combineNormalAndHeight pour les matériaux ASM
 * &amp;lbrack ; Rendu&amp;rbrack ; Correction des utilisations des textures affichables avec Vulkan
 * &amp;lbrack ; Rendu&amp;rbrack ; Marquer l&#39;arbre comme sale lorsque la sortie d&#39;utilisation unique a changé
+* &amp;lbrack ; Rendu&amp;rbrack ; Conserver les valeurs de matériau et les paramètres de rendu lors du changement de maillage
 * &amp;lbrack ;Rendering&amp;rbrack ; Utilisez la structure de référence appropriée pour calculer les nœuds de l&#39;arborescence
+* &amp;lbrack ; Scripting&amp;rbrack ; Appliquer le paramètre de répétition de texture dans render_scène
 * &amp;lbrack ; Scripting&amp;rbrack ; Ne pas bloquer si un problème se produit lors d&#39;une exportation
 * &amp;lbrack ; Scripting&amp;rbrack ; Sure import_images() renvoie le calque importé
 * &amp;lbrack ; Scripting&amp;rbrack ; La définition d&#39;une retouche d&#39;image sur une référence de ressource d&#39;image échoue
+* &amp;lbrack ; Scripting&amp;rbrack ; Show Python script errors in the Logs panel
 * &amp;lbrack ; Scripting&amp;rbrack ; get_filters() ne renvoie pas de filtres dynamiques
 * &amp;lbrack ; Thumbnail&amp;rbrack ; Corrige les crashs potentiels lors de la génération de la vignette
 * &amp;lbrack ; Thumbnail&amp;rbrack ; Recréez le générateur de vignettes lorsque la mise en page change
@@ -123,7 +142,9 @@ Plus d&#39;informations [*ici*](https://www.adobe.com/go/substance-3d-sampler-6.
 * &amp;lbrack ; UI&amp;rbrack ; Corriger les marges contextuelles d&#39;exportation
 * &amp;lbrack ; UI&amp;rbrack ; Correction de la taille du titre de section
 * &amp;lbrack ; UI&amp;rbrack ; Corriger la faute de frappe dans une chaîne
+* &amp;lbrack ; UI&amp;rbrack ; Fixer les panneaux mobiles aux écrans secondaires gauches
 * La boîte de dialogue du fichier &amp;lbrack ; UI&amp;rbrack ; Linux utilise désormais le plug-in GTK
+* &amp;lbrack ; UI&amp;rbrack ; Empêcher les clics de passer par l&#39;accesseur rapide
 * &amp;lbrack ;UI&amp;rbrack ; Empêcher le crash lors de l’affichage d’un émoji
 * &amp;lbrack ;UI&amp;rbrack ; Renommer les fichiers .ssa comme « archive Adobe Substance 3D Sampler » (sans version ni Beta)
 * &amp;lbrack ; UI&amp;rbrack ; Restaurer la décélération cliquable lors de l&#39;utilisation de la souris
