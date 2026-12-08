@@ -1,6 +1,6 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-sampler/features-and-workflows/generative-workflows.html"
-breadcrumb-title: ''
+helpx_url: "https://helpx.adobe.com/substance-3d-sampler/features-and-workflows/generative-workflows.html"
+breadcrumb-title: ""
 description: Découvrez comment utiliser les workflows génératifs dans Substance 3D Sampler, y compris les fonctionnalités de synthèse de texte, de texture de texte et d’image en texture.
 helpx_creative_field: ""
 helpx_description: Substance 3D Sampler
@@ -8,15 +8,14 @@ helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
 title: Workflows génératifs
-user-guide-description: ''
-user-guide-title: ''
-source-git-commit: 55277f7a92e97bf530dd2a2edf4e16c88bb57793
+user-guide-description: ""
+user-guide-title: ""
+hold: true
+source-git-commit: 1c96aba0485224fb7bdb40931f74b7b016a7a08f
 workflow-type: tm+mt
 source-wordcount: '595'
 ht-degree: 0%
-
 ---
-
 
 # Workflows génératifs
 

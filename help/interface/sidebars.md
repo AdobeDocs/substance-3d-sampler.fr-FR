@@ -1,9 +1,9 @@
 ---
-helpx_url: "https://helpx.adobe.com/fr/substance-3d-sampler/interface/sidebars.html"
+helpx_url: "https://helpx.adobe.com/substance-3d-sampler/interface/sidebars.html"
 description: Découvrez les barres latérales gauche et droite de l’interface de Substance 3D Sampler pour naviguer dans les outils, les panneaux et les fonctionnalités de l’application.
 title: Barres latérales
-hold: true
-source-git-commit: 09278e59a21757710d15d1bb447002a4aecb25a7
+hold: false
+source-git-commit: 69d23469c45aa42ef42ee767b4aa5f88f4b24d1c
 workflow-type: tm+mt
 source-wordcount: '358'
 ht-degree: 5%
@@ -21,7 +21,7 @@ Dans la **barre latérale gauche**, vous pouvez :
 
 * **Ajouter et importer du contenu** : importez des images et sélectionnez la manière dont elles doivent être intégrées dans votre projet.
 * **Parcourir les ressources 3D** : accédez à des milliers de matériaux depuis Substance 3D Assets dans Creative Cloud Desktop.
-* Accéder aux **actions rapides** : ensemble d&#39;actions permettant d&#39;atteindre rapidement certains objectifs. [En savoir plus sur les **actions rapides &#x200B;**](../features-and-workflows/quick-actions.md)**.**
+* Accéder aux **actions rapides** : ensemble d&#39;actions permettant d&#39;atteindre rapidement certains objectifs. [En savoir plus sur les **actions rapides **](../features-and-workflows/quick-actions.md)**.**
 * Accédez rapidement aux filtres.
 * Rouvrez les panneaux suivants lorsqu’ils sont fermés :
   * Le panneau **Actions rapides**.
