@@ -1,14 +1,14 @@
 ---
-helpx_url: 'https://helpx.adobe.com/fr/substance-3d-sampler/release-notes/all-changes.html'
+helpx_url: 'https://helpx.adobe.com/substance-3d-sampler/release-notes/all-changes.html'
 breadcrumb-title: ''
 description: Passez en revue toutes les modifications et mises à jour des versions de Substance 3D Sampler pour suivre l’évolution des fonctionnalités et les améliorations au fil du temps.
 helpx_description: Sampler > Release Notes > All Changes
 title: Toutes les modifications
 user-guide-description: ''
 user-guide-title: ''
-source-git-commit: 275dc218870f111aa99533840a5aea4c3d22f0cf
+source-git-commit: 19e596468a9144ad032ba2a488487fd4582ee5e0
 workflow-type: tm+mt
-source-wordcount: '24964'
+source-wordcount: '26210'
 ht-degree: 0%
 ---
 
@@ -18,16 +18,129 @@ Cette page regroupe toutes les modifications apportées à Substance 3D Sampler,
 
 ## Version 6
 
+## Notes de mise à jour V6.1
+
+*(Publié Le 8 Décembre 2026)*
+
+## Ajouté
+
+* &amp;lbrack ; vue 3D&amp;rbrack ; Mettre à jour les maillages intégrés avec des versions subdivisées
+* &amp;lbrack ; Application&amp;rbrack ; Nouvelle façon de signaler les avertissements de configuration matérielle minimale requise
+* &amp;lbrack ;Captis&amp;rbrack ; Ajouter une option pour choisir entre 4 et 8 angles de polarisation
+* &amp;lbrack ;Captis&amp;rbrack ; Détecte les périphériques Captis déconnectés
+* &amp;lbrack ; Captis&amp;rbrack ; Nouvelle action rapide Captis
+* &amp;lbrack ; Content&amp;rbrack ; Mettre à jour la ressource de démarrage de broderie et les ressources de maillage
+* &amp;lbrack ;Export&amp;rbrack ; Signale correctement les échecs d&#39;exportation à l&#39;utilisateur
+* &amp;lbrack ;Export&amp;rbrack ; Update Unreal Moteur 4 export preset (renommé Unreal Moteur 5)
+* &amp;lbrack ; Performance&amp;rbrack ; La création de ressources à partir du fichier est désormais asynchrone
+* &amp;lbrack ; Performance&amp;rbrack ; Déplacer la charge de travail du thread principal vers les threads de travail
+* &amp;lbrack ; Performance&amp;rbrack ; Nouveau mode de performance
+* &amp;lbrack ;Project&amp;rbrack ; Avertir l&#39;utilisateur si l&#39;enregistrement du projet échoue
+* &amp;lbrack ; Scripting&amp;rbrack ; Nouvelle méthode generate_thumbnail pour les actifs et nouvelle propriété type pour les ressources
+* &amp;lbrack ; Scripting&amp;rbrack ; Rendu d&#39;un instantané de vue 3D dans un fichier à partir du module Python
+* &amp;lbrack ;UI&amp;rbrack ; Cliquer n&#39;importe où sur une zone de dépôt ouvre la boîte de dialogue du fichier
+* &amp;lbrack ; UI&amp;rbrack ; Raccourcis de la barre de navigation de gauche vers les outils (égaliser, recadrer, répétition, transformer, réparer, couleur, ...)
+* &amp;lbrack ; UI&amp;rbrack ; Mettez à niveau qt-spectrum pour obtenir les dernières icônes
+
+## Fixe
+
+* &amp;lbrack ; vue 3D&amp;rbrack ; Corriger immédiatement le Décalage des UV et la rotation, supprimer l&#39;échelle normale pour l&#39;OpenPBR
+* &amp;lbrack ; vue 3D&amp;rbrack ; Correction du rendu de viewport Hydra sous Linux
+* &amp;lbrack ;vue 3D&amp;rbrack ; Empêcher un crash en s&#39;assurant qu&#39;aucune modification de scène ne se produit pendant la suppression du viewport
+* &amp;lbrack ;vue 3D&amp;rbrack ; Supprimez correctement les informations de displacement (height) lors de la modification de l&#39;actif affiché
+* &amp;lbrack ;vue 3D&amp;rbrack ; Mettre correctement à jour le document lors de la suppression du maillage
+* &amp;lbrack ;Analytics&amp;rbrack ; Empêcher les crashs lorsque le SDK Analytics ne parvient pas à s&#39;initialiser
+* &amp;lbrack ; Application&amp;rbrack ; Garantir que la surface reste active lors du calcul des informations de débogage du filtre dynamique
+* &amp;lbrack ; Application&amp;rbrack ; Corriger le crash à la sortie de la Scène
+* &amp;lbrack ;Application&amp;rbrack ; Corriger un crash potentiel lors de la suppression d&#39;un actif pendant l&#39;arrêt du service de base de données d&#39;actifs
+* &amp;lbrack ; Application&amp;rbrack ; Correction des durées de vie de la ressource d&#39;arrêt Eclair et du producteur
+* &amp;lbrack ; Application&amp;rbrack ; Durcir Qt et les chemins d&#39;arrêt de l&#39;application
+* &amp;lbrack ; Application&amp;rbrack ; Améliorer la détection des spécifications inférieures au minimum grâce à la RAM et aux marges de sécurité VRAM
+* &amp;lbrack ;Application&amp;rbrack ; Maintenir le moteur de rendu par lots actif pendant que les demandes de cache en attente sont terminées
+* &amp;lbrack ;Application&amp;rbrack ; Empêcher les crashs causés par l&#39;accès simultané à la structure de Substance
+* &amp;lbrack ;Application&amp;rbrack ; Empêcher un crash en testant que le nœud n&#39;est pas nul avant d&#39;y accéder
+* &amp;lbrack ; Application&amp;rbrack ; Empêcher un crash causé par l&#39;accès au premier élément d&#39;un vecteur vide
+* &amp;lbrack ;Application&amp;rbrack ; Empêcher un crash dans invalidateVisibleIfs
+* &amp;lbrack ;Application&amp;rbrack ; Empêcher un crash lors de la création d&#39;actifs pendant l&#39;arrêt du service de base de données
+* &amp;lbrack ; Application&amp;rbrack ; Empêcher la condition de course à la sortie
+* &amp;lbrack ;Application&amp;rbrack ; Sécuriser le thread des informations de débogage du cache pour empêcher un crash
+* &amp;lbrack ; Assets&amp;rbrack ; Assurez-vous que les ressources sont correctement sécurisées derrière le bon verrou
+* &amp;lbrack ; Assets&amp;rbrack ; Mettre à jour les modèles de collection d&#39;arborescence sur le thread principal
+* &amp;lbrack ; Captis&amp;rbrack ; Bogue avec valeur d&#39;intensité en mode manuel
+* &amp;lbrack ; Captis&amp;rbrack ; Empêcher l&#39;utilisateur de sélectionner une zone plus grande que celle autorisée par le back-end
+* &amp;lbrack ; Channel Settings&amp;rbrack ; Double occurrence de SpecularColor dans ASM
+* &amp;lbrack ; Channel Settings&amp;rbrack ; Corriger l&#39;identifiant d&#39;une utilisation créée à partir d&#39;une chaîne
+* &amp;lbrack ; Content&amp;rbrack ; problème d&#39;opacité d&#39;Atlas scatter
+* &amp;lbrack ;Content&amp;rbrack ; Le filtre Broderie n&#39;a pas de fonction métallique
+* &amp;lbrack ; Content&amp;rbrack ; Réparer le filtre de perforation
+* &amp;lbrack ; Content&amp;rbrack ; Correction de la catégorie du filtre de stylisation et de quelques correctifs dans le panneau Ressources
+* &amp;lbrack ; Content&amp;rbrack ; Update Fill filter
+* &amp;lbrack ;Creative Cloud&amp;rbrack ; Correction du chemin d’accès aux ressources 3D dans Creative Cloud
+* &amp;lbrack ; Moteur&amp;rbrack ; Empêcher un crash lors de l&#39;accès aux données de moteur lorsque la tâche a été annulée
+* &amp;lbrack ; Export&amp;rbrack ; Add defensive code to check structure&#39;s tree is not null
+* &amp;lbrack ;Export&amp;rbrack ; Code défensif pour éviter les crashs dans la génération SBS
+* &amp;lbrack ; Export&amp;rbrack ; Active la génération d&#39;utilisations personnalisées, même si elles sont connues par le moteur
+* &amp;lbrack ; Export&amp;rbrack ; Fix export presets
+* Les Maps normal &amp;lbrack ; Export&amp;rbrack ; sont exportées brutes dans USD
+* &amp;lbrack ; Export&amp;rbrack ; Utiliser des libellés de sortie au lieu d&#39;utilisations lors de l&#39;exportation avec un paramètre prédéfini
+* &amp;lbrack ; Paramètres exposés&amp;rbrack ; Corriger les paramètres exposés des filtres dynamiques
+* &amp;lbrack ; Paramètres exposés&amp;rbrack ; Correction de la mise à jour de paramètre exposé lorsque son nom change
+* &amp;lbrack ; Filters&amp;rbrack ; S’assurer que les identifiants de réglage des filtres dynamiques sont identiques entre chaque exécution sur chaque plate-forme
+* &amp;lbrack ; Filters&amp;rbrack ; Masquer les utilisations non prises en charge dans la sélection de mappage de mosaïque automatique
+* &amp;lbrack ; Layers&amp;rbrack ; La modification de la visibilité des calques recrée toujours des structures
+* &amp;lbrack ; Layers&amp;rbrack ; Crash lors de l&#39;aplatissement d&#39;un tampon de Clone sur quelque chose
+* &amp;lbrack ; Layers&amp;rbrack ; L&#39;insertion d&#39;un générateur directement sur la pile définit désormais correctement les réglages et le nom du nœud
+* &amp;lbrack ; Layers&amp;rbrack ; L&#39;insertion d&#39;un générateur avec Remplir correctement affiche la texture dans le sélecteur
+* &amp;lbrack ; Layers&amp;rbrack ; Empêcher un crash lors de la modification de la cible d&#39;un remplissage pendant le dessin
+* &amp;lbrack ; Layers&amp;rbrack ; Actualise le panneau des propriétés lors du changement de matériau au sein d&#39;un projet
+* &amp;lbrack ; Localization&amp;rbrack ; Fix Chinese charset compliance to GB18030
+* &amp;lbrack ; Taille physique&amp;rbrack ; Désactiver l&#39;échelle physique lorsque la taille physique est désactivée
+* &amp;lbrack ; Taille physique&amp;rbrack ; Conserver la taille de taille physique et d&#39;entrée modifiable lors du remplissage
+* &amp;lbrack ;Project&amp;rbrack ; Crash lors de l&#39;enregistrement après avoir peint sur un tampon de Clone
+* &amp;lbrack ;Project&amp;rbrack ; Vérifiez que les noms de session et de projet sont réellement enregistrés
+* &amp;lbrack ;Project&amp;rbrack ; Conserver le projet marqué comme modifié lorsque des modifications sont effectuées pendant un enregistrement
+* &amp;lbrack ;Project&amp;rbrack ; Empêcher un crash lors de l&#39;enregistrement d&#39;un arbre
+* &amp;lbrack ;Project&amp;rbrack ; La restauration d&#39;un projet corrompu à partir de la base de données est de retour
+* &amp;lbrack ; Actions rapides&amp;rbrack ; Affiche la fenêtre contextuelle de sélection d&#39;image lorsqu&#39;il n&#39;y a aucune image dans la pile
+* &amp;lbrack ; Actions rapides&amp;rbrack ; Résoudre les problèmes d&#39;actions rapides ; l&#39;annulation d&#39;une action rapide ne ferme plus le démarrage rapide
+* &amp;lbrack ;Quick Actions&amp;rbrack ; Import textures asks pour activer certains canaux et ne doit pas
+* &amp;lbrack ; Actions rapides&amp;rbrack ; Empêcher un crash si une action rapide ne parvient pas à se charger
+* &amp;lbrack ; Quick Actions&amp;rbrack ; Update quick actions content
+* &amp;lbrack ; Rendering&amp;rbrack ; Fix combineNormalAndHeight pour les matériaux ASM
+* &amp;lbrack ; Rendu&amp;rbrack ; Correction des utilisations des textures affichables avec Vulkan
+* &amp;lbrack ; Rendu&amp;rbrack ; Marquer l&#39;arbre comme sale lorsque la sortie d&#39;utilisation unique a changé
+* &amp;lbrack ; Rendu&amp;rbrack ; Conserver les valeurs de matériau et les paramètres de rendu lors du changement de maillage
+* &amp;lbrack ;Rendering&amp;rbrack ; Utilisez la structure de référence appropriée pour calculer les nœuds de l&#39;arborescence
+* &amp;lbrack ; Scripting&amp;rbrack ; Appliquer le paramètre de répétition de texture dans render_scène
+* &amp;lbrack ; Scripting&amp;rbrack ; Ne pas bloquer si un problème se produit lors d&#39;une exportation
+* &amp;lbrack ; Scripting&amp;rbrack ; Sure import_images() renvoie le calque importé
+* &amp;lbrack ; Scripting&amp;rbrack ; La définition d&#39;une retouche d&#39;image sur une référence de ressource d&#39;image échoue
+* &amp;lbrack ; Scripting&amp;rbrack ; Show Python script errors in the Logs panel
+* &amp;lbrack ; Scripting&amp;rbrack ; get_filters() ne renvoie pas de filtres dynamiques
+* &amp;lbrack ; Thumbnail&amp;rbrack ; Corrige les crashs potentiels lors de la génération de la vignette
+* &amp;lbrack ; Thumbnail&amp;rbrack ; Recréez le générateur de vignettes lorsque la mise en page change
+* &amp;lbrack ; UI&amp;rbrack ; La modification de l&#39;actif peut définir l&#39;échelle d&#39;height sur la valeur maximale du curseur
+* &amp;lbrack ;UI&amp;rbrack ; Le dessin dans une texture met à jour le sélecteur de textures en temps réel
+* &amp;lbrack ;UI&amp;rbrack ; L&#39;entrée en mode plein écran sans agrandissement remplit désormais toute la fenêtre
+* &amp;lbrack ; UI&amp;rbrack ; Réparer le lien rompu vers le magazine Substance
+* &amp;lbrack ; UI&amp;rbrack ; Corriger les marges contextuelles d&#39;exportation
+* &amp;lbrack ; UI&amp;rbrack ; Correction de la taille du titre de section
+* &amp;lbrack ; UI&amp;rbrack ; Corriger la faute de frappe dans une chaîne
+* &amp;lbrack ; UI&amp;rbrack ; Fixer les panneaux mobiles aux écrans secondaires gauches
+* La boîte de dialogue du fichier &amp;lbrack ; UI&amp;rbrack ; Linux utilise désormais le plug-in GTK
+* &amp;lbrack ; UI&amp;rbrack ; Empêcher les clics de passer par l&#39;accesseur rapide
+* &amp;lbrack ;UI&amp;rbrack ; Empêcher le crash lors de l’affichage d’un émoji
+* &amp;lbrack ;UI&amp;rbrack ; Renommer les fichiers .ssa comme « archive Adobe Substance 3D Sampler » (sans version ni Beta)
+* &amp;lbrack ; UI&amp;rbrack ; Restaurer la décélération cliquable lors de l&#39;utilisation de la souris
+* &amp;lbrack ; UI&amp;rbrack ; Petits correctifs dans la boîte de dialogue « Créer un nouveau matériau »
+
 ### **6.0.4**
 
 *(sortie : 24 septembre 2026)*
 
-**Modifié**
-Mise à jour de la Substance Engine de [Moteur] vers la version 9.6.1
+**Changed**&amp;lbrack;Moteur&amp;rbrack; Update Substance Engine to 9.6.1
 
-**Fixe**
-crash [Calques] lors de l’ajout d’une image au masque embossage
-[Correctifs généraux de sécurité]
+**Correction**&amp;lbrack;Crash Layers&amp;rbrack ; lors de l&#39;ajout d&#39;une image au masque embossage &amp;lbrack ;Security&amp;rbrack ; Corrections générales
 
 ### **6.0.3**
 
@@ -35,7 +148,7 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 
 **Fixe :**
 
-[Rendu] : solution de contournement temporaire inversée pour les pilotes NVIDIA défectueux
+&amp;lbrack ; Rendering&amp;rbrack ; Revert solution de contournement temporaire pour les pilotes NVIDIA défectueux
 
 ### **6.0.2**
 
@@ -340,7 +453,7 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 * &amp;lbrack ; vue 3D&amp;rbrack ; le plan et la grille du Sol sont verticaux lorsque la scène est en Z vers le haut
 * &amp;lbrack ;vue 3D&amp;rbrack ; Le maillage disparaît parfois
 * &amp;lbrack ;Application&amp;rbrack ; La fermeture de la fenêtre de connexion au démarrage sans connexion entraîne parfois le crash de l&#39;application
-* &lbrack;Application&amp;rbrack ; Crash lorsque l&#39;accès au fichier de configuration des plug-ins est refusé
+* &amp;lbrack;Application&amp;rbrack ; Crash lorsque l&#39;accès au fichier de configuration des plug-ins est refusé
 * &amp;lbrack ;Application&amp;rbrack ; Le matériau actuel n&#39;est pas sélectionné lorsque le projet est enregistré
 * &amp;lbrack ;Application&amp;rbrack ; La réinitialisation à la disposition par défaut définit la résolution sur 64x64
 * &amp;lbrack ;Application&amp;rbrack ; Sampler effectue parfois un crash lors du rendu d’une pile de calques
@@ -398,13 +511,13 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 * &amp;lbrack ;vue 3D&amp;rbrack ; Lorsque vous passez de la projection orthographique à la perspective, le viewport devient gris
 * &amp;lbrack ; Application&amp;rbrack ; Crash au démarrage lors de la vérification des capacités GPU
 * crash &amp;lbrack ; Application&amp;rbrack ; pendant l&#39;installation
-* &lbrack;Application&amp;rbrack ; Crash à la fermeture après avoir cliqué avec le bouton droit sur un champ de métadonnées
+* &amp;lbrack;Application&amp;rbrack ; Crash à la fermeture après avoir cliqué avec le bouton droit sur un champ de métadonnées
 * L&#39;Éclairage d&#39;environnement &amp;lbrack ;Application&amp;rbrack ; est manquant lors de l&#39;ouverture d&#39;un SBSAR à partir de l&#39;explorateur de fichiers du système d&#39;exploitation
 * &amp;lbrack ;Application&amp;rbrack ; L&#39;ouverture d&#39;un fichier .sbsar pendant que Sampler est en cours d&#39;exécution modifie le paramètre de Répétition de Texture
 * &amp;lbrack ; Captis&amp;rbrack ; Certaines métadonnées peuvent ne pas être transférées entre les étapes de capture
 * &amp;lbrack ; Captis&amp;rbrack ; Le nom de l&#39;actif créé n&#39;est pas celui saisi dans le champ de métadonnées
 * &amp;lbrack ;Content&amp;rbrack ; L&#39;exemple de projet demande une mise à jour du filtre mais est déjà à jour
-* &lbrack;Filters&amp;rbrack ; Le filtre de réglage Normal/height n&#39;a pas d&#39;icône
+* &amp;lbrack;Filters&amp;rbrack ; Le filtre de réglage Normal/height n&#39;a pas d&#39;icône
 * &amp;lbrack ; Layers&amp;rbrack ; Cannot change images in an image import layer
 * crashs &amp;lbrack ; Layers&amp;rbrack ; lors de l&#39;utilisation du filtre Mise à l&#39;échelle
 * &amp;lbrack ; Layers&amp;rbrack ; La mise en Matériau d&#39;un projet avec une ancienne image rend le matériau entièrement noir
@@ -536,8 +649,8 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 **Fixe :**
 
 * crash &amp;lbrack ;Application&amp;rbrack ; lors de l’ouverture d’un fichier de projet endommagé
-* &lbrack;Application&amp;rbrack ; Crash lorsque le projet contient des ressources corrompues
-* &lbrack;Application&amp;rbrack ; Crash lors de la déconnexion d&#39;un moniteur sous Windows
+* &amp;lbrack;Application&amp;rbrack ; Crash lorsque le projet contient des ressources corrompues
+* &amp;lbrack;Application&amp;rbrack ; Crash lors de la déconnexion d&#39;un moniteur sous Windows
 * Icône d&#39;application &amp;lbrack ; incorrecte dans la barre des tâches Windows
 * &amp;lbrack ;Application&amp;rbrack ; La corruption du fichier de configuration principal peut entraîner la suppression de fichiers
 * Les panneaux &amp;lbrack ; Application&amp;rbrack ; apparaissent devant les fenêtres contextuelles
@@ -582,7 +695,7 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 
 **Fixe :**
 
-* &lbrack;L&#39;enregistrement d&#39;un projet sur un partage réseau sous Windows corrompt le fichier de projet
+* &amp;lbrack;L&#39;enregistrement d&#39;un projet sur un partage réseau sous Windows corrompt le fichier de projet
 
 ### **4.3.1 EMPANADA**
 
@@ -672,7 +785,7 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 
 * &amp;lbrack ;capture 3D&amp;rbrack ; Cliquer sur « Précédent » après l&#39;alignement puis sur « Suivant » ne met pas à jour le nuage de points
 * maillage &amp;lbrack ; capture 3D&amp;rbrack ; affiché avec des trous après avoir été ajouté au projet
-* &lbrack;Application&amp;rbrack ; Crash lors de la sortie du mode plein écran après une Capture 3D
+* &amp;lbrack;Application&amp;rbrack ; Crash lors de la sortie du mode plein écran après une Capture 3D
 * &amp;lbrack ; Application&amp;rbrack ; Crash avec fichiers image conçus
 * &amp;lbrack ;Application&amp;rbrack ; Si vous êtes dans « Toutes les bibliothèques » lorsque vous quittez Sampler, le panneau Actifs devient vide au redémarrage
 * &amp;lbrack ; Application&amp;rbrack ; Fuite de mémoire lors de l&#39;exportation du matériau
@@ -864,7 +977,7 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 * &amp;lbrack ;capture 3D&amp;rbrack ; Conserver la position de la caméra lors du changement de version
 * &amp;lbrack ; capture 3D&amp;rbrack ; Fusionner tous les groupes d&#39;un objet en un seul
 * &amp;lbrack ; capture 3D&amp;rbrack ; a renommé les maillages générés en Original
-* &lbrack;Application&amp;rbrack ; Crash lors de la tentative de génération de la vignette d&#39;une image inexistante
+* &amp;lbrack;Application&amp;rbrack ; Crash lors de la tentative de génération de la vignette d&#39;une image inexistante
 * L&#39;icône de la corbeille &amp;lbrack ; Assets&amp;rbrack ; ne fait rien dans le panneau Actifs
 * &amp;lbrack ; Content&amp;rbrack ; La mise à jour des filtres avec des emplacements de matériau ne fonctionne pas comme prévu
 * &amp;lbrack ; Export&amp;rbrack ; crash possible lors de l’exportation d’une ressource avec des filtres spécifiques
@@ -1000,7 +1113,7 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 
 **Fixe :**
 
-* &lbrack;Application&amp;rbrack ; Crash lors de l&#39;ouverture d&#39;un projet récent et de l&#39;enregistrement dans la boîte de dialogue de confirmation
+* &amp;lbrack;Application&amp;rbrack ; Crash lors de l&#39;ouverture d&#39;un projet récent et de l&#39;enregistrement dans la boîte de dialogue de confirmation
 * La boîte de dialogue Fichier &amp;lbrack ;Application&amp;rbrack ; empêche l&#39;ouverture des fichiers .ssa
 * Les boîtes de dialogue du fichier &amp;lbrack ;Application&amp;rbrack ; peuvent apparaître dans une fenêtre en arrière-plan sur macOS
 * &amp;lbrack ;Application&amp;rbrack ; crash potentiel lors de l&#39;ouverture de projets 3.2
@@ -1126,7 +1239,7 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 
 * &amp;lbrack ; L&#39;application&amp;rbrack ; pouvait avoir un crash à la fermeture lorsqu&#39;une génération de vignettes était en cours
 * L&#39;application &amp;lbrack ;Application&amp;rbrack ; peut se mettre en crash lors de l&#39;utilisation de « Enregistrer sous » à la sortie
-* L&#39;application &lbrack;Application&rbrack; peut se bloquer lors de l&#39;arrêt de MacOS
+* L&#39;application &amp;lbrack;Application&amp;rbrack; peut se bloquer lors de l&#39;arrêt de MacOS
 * &amp;lbrack ;Application&amp;rbrack ; L&#39;enregistrement avec la boîte de dialogue Couleur ouverte n&#39;enregistre pas ses modifications
 * &amp;lbrack ; Export&amp;rbrack ; La convention de dénomination d&#39;utilisation n&#39;est pas correcte lors de l&#39;exportation
 * &amp;lbrack ; Layers&amp;rbrack ; Déposer un matériau au-dessus d&#39;un filtre peut provoquer un crash
@@ -1134,7 +1247,7 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 * &amp;lbrack ; Les champs de métadonnées&amp;rbrack ; vides sont exportés
 * &amp;lbrack ; Metadata&amp;rbrack ; Lorsqu&#39;il n&#39;y a qu&#39;un seul élément de métadonnées, l&#39;interface utilisateur vous permet de le réorganiser
 * &amp;lbrack ;Project&amp;rbrack ; Compute ne se termine jamais après la duplication d&#39;un matériau
-* L&#39;&amp;élément de projet lbrack;Project&rbrack; est dupliqué après l&#39;enregistrement initial du projet
+* L&#39;&amp;élément de projet lbrack;Project&amp;rbrack; est dupliqué après l&#39;enregistrement initial du projet
 * &amp;lbrack ;Project&amp;rbrack ; calculs inutiles lors du changement de ressource
 * &amp;lbrack ; Rendu&amp;rbrack ; Certaines piles de calques ne s&#39;affichent pas correctement après la suppression d&#39;un calque
 * &amp;lbrack ; Security&amp;rbrack ; Fix CVE-2015-20107
@@ -1421,7 +1534,7 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 **Ajouté :**
 
 * &amp;lbrack ;Interoperability&amp;rbrack ; Envoyer des ressources (SBS ou SBSAR) à Substance 3D Designer
-* &lbrack;Interopérabilité&amp;rbrack ; Définissez dans les préférences le format par défaut pour l&#39;interopérabilité avec Substance 3D Designer
+* &amp;lbrack;Interopérabilité&amp;rbrack ; Définissez dans les préférences le format par défaut pour l&#39;interopérabilité avec Substance 3D Designer
 * &amp;lbrack ;Interoperability&amp;rbrack ; Recevoir plusieurs ressources d’Adobe Bridge
 * &amp;lbrack ; UI&amp;rbrack ; Nouveau widget Générateur aléatoire
 * &amp;lbrack ; UI&amp;rbrack ; Mise à jour du menu contextuel
@@ -1501,7 +1614,7 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 * &amp;lbrack ; Layers&amp;rbrack ; Crash lors de l&#39;utilisation d&#39;une image non valide comme éclairage d&#39;environnement
 * &amp;lbrack ; Layers&amp;rbrack ; Corriger l&#39;importation en double lors de l&#39;insertion d&#39;un filtre à plusieurs graphes
 * &amp;lbrack ; Layers&amp;rbrack ; La réorganisation des calques ne fonctionne pas toujours
-* &lbrack;Project&amp;rbrack ; Crash lors du chargement d&#39;un fichier de projet incomplet
+* &amp;lbrack;Project&amp;rbrack ; Crash lors du chargement d&#39;un fichier de projet incomplet
 * crash &amp;lbrack ;Project&amp;rbrack ; lors de l&#39;ouverture d&#39;un projet corrompu
 * &amp;lbrack ; Project&amp;rbrack ; Certaines ressources peuvent disparaître d&#39;un projet
 * &amp;lbrack ;Properties&amp;rbrack ; Corriger les paramètres prédéfinis manquants du filtre
@@ -1568,7 +1681,7 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 * Le bouton &amp;lbrack ; Layers&amp;rbrack ; Reset all settings ne réinitialise pas les valeurs des widgets déroulants
 * &amp;lbrack ; Layers&amp;rbrack ; Annuler/rétablir lors de la modification d’une image sur le calque d’importation d’image marque le projet comme modifié et donc permet d’enregistrer
 * Les utilisations de &amp;calques&amp;rbrack ; peuvent être arrêtées par les calques de fusion
-* &lbrack;Project&amp;rbrack ; Crash lors du chargement d&#39;un projet hérité avec un dossier de dépendances manquant
+* &amp;lbrack;Project&amp;rbrack ; Crash lors du chargement d&#39;un projet hérité avec un dossier de dépendances manquant
 * crash de &amp;lbrack ;Project&amp;rbrack ; lors de l&#39;utilisation d&#39;annuler/rétablir après l&#39;enregistrement
 * &amp;lbrack ; Project&amp;rbrack ; L&#39;ouverture d&#39;un Fichier sbsar contenant un éclairage d&#39;environnement crée un actif de matériau
 * &amp;lbrack ;Project&amp;rbrack ; Renommer un matériau peut déclencher une génération de vignettes
@@ -1634,8 +1747,8 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 * &amp;lbrack ;Project&amp;rbrack ; Enregistrer en tant que projet vous demandera de sélectionner l&#39;emplacement où enregistrer votre projet
 * &amp;lbrack ;Project&amp;rbrack ; La fermeture de Sampler vous demandera d&#39;enregistrer votre projet s&#39;il n&#39;est pas enregistré
 * &amp;lbrack ;Project&amp;rbrack ; La fermeture de Sampler vous demandera d&#39;enregistrer votre projet si des modifications ont été apportées depuis le dernier enregistrement
-* &lbrack;Project&amp;rbrack ; Le nom de votre projet est affiché au-dessus du viewport
-* &lbrack;Project&amp;rbrack ; Le nom du projet est en italique avec une étoile s&#39;il n&#39;est pas enregistré ou s&#39;il contient des modifications depuis le dernier enregistrement
+* &amp;lbrack;Project&amp;rbrack ; Le nom de votre projet est affiché au-dessus du viewport
+* &amp;lbrack;Project&amp;rbrack ; Le nom du projet est en italique avec une étoile s&#39;il n&#39;est pas enregistré ou s&#39;il contient des modifications depuis le dernier enregistrement
 * &amp;lbrack ;Project&amp;rbrack ; Ouvrir un fichier de projet .ssa directement à partir de l&#39;explorateur du système d&#39;exploitation
 * &amp;lbrack ;Project&amp;rbrack ; L&#39;ouverture d&#39;un fichier .sbsar depuis votre explorateur de système d&#39;exploitation lancera Sampler avec un nouveau projet doté de ce .fichier sbsar prêt à l&#39;emploi
 * &amp;lbrack ;Project&amp;rbrack ; Ouvrez un fichier .alch (ancien fichier de Substance Alchemist) à partir de votre explorateur de système d&#39;exploitation
@@ -1828,7 +1941,7 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 * &amp;lbrack ; Image à Matériau&amp;rbrack ; Nouveaux paramètres pour contrôler l&#39;intensité du plaisir
 * &amp;lbrack ; Thumbnails&amp;rbrack ; Nouveau générateur de vignettes basé sur le rendu PBR de la Substance Designer
 * &amp;lbrack ; Thumbnails&amp;rbrack ; Mettre à jour les matériaux de base et les atlas pour incorporer leur miniature
-* &lbrack;Thumbnails&amp;rbrack ; Récupérez la vignette du fichier .fichier sbsar si elle existe
+* &amp;lbrack;Thumbnails&amp;rbrack ; Récupérez la vignette du fichier .fichier sbsar si elle existe
 * &amp;lbrack ; Thumbnails&amp;rbrack ; Modifier la qualité des vignettes dans les Préférences
 * &amp;lbrack ; Moteur&amp;rbrack ; Mise à jour vers la version 8 de la Substance Engine
 * &amp;lbrack ; Localization&amp;rbrack ; Chinese localization
@@ -1845,7 +1958,7 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 * &amp;lbrack ; Content&amp;rbrack ; Ajouter un filtre Coloriser
 * &amp;lbrack ; Content&amp;rbrack ; Add Replace Color Filters
 * &amp;lbrack ;Content&amp;rbrack ; Transformer : ajouter la possibilité de désactiver la transformation sur un canal spécifique
-* &lbrack;Content&amp;rbrack ; Transforme : ajouter une rotation lorsque le transforme sécurisé est activé
+* &amp;lbrack;Content&amp;rbrack ; Transforme : ajouter une rotation lorsque le transforme sécurisé est activé
 * &amp;lbrack ; Content&amp;rbrack ; Color Variation : ajoutez une option de segmentation pour choisir comment distribuer les couleurs
 
 **Fixe :**
@@ -1854,7 +1967,7 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 * &amp;lbrack ; Layers&amp;rbrack ; Empêcher les crashs lors de plusieurs actions Annuler/Rétablir
 * &amp;lbrack ; Layers&amp;rbrack ; Crash lors de l&#39;utilisation de Image vers Matériau (optimisé par l&#39;IA), avec log : ordinal de périphérique non valide
 * &amp;lbrack ; Filters&amp;rbrack ; Améliorer la détection des cartes graphiques NVIDIA pour les fonctionnalités spécifiques à NVidia
-* &lbrack;Application&amp;rbrack ; Crash lors de la fermeture de l&#39;application
+* &amp;lbrack;Application&amp;rbrack ; Crash lors de la fermeture de l&#39;application
 * &amp;lbrack ;Application&amp;rbrack ; Correction de la détection de la quantité de VRAM sur MacOS
 * &amp;lbrack ; Export&amp;rbrack ; Certains paramètres prédéfinis d&#39;exportation sont parfois manquants
 * &amp;lbrack ; Content&amp;rbrack ; Effet Peinture à l&#39;huile - Correction de la plage d&#39;heights avec une amplitude de displacement élevée
@@ -1895,7 +2008,7 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 * &amp;lbrack ; Content&amp;rbrack ; Arrondi aux inférieurs Tiles - Opacité et specular level de la poignée
 * &amp;lbrack ; Content&amp;rbrack ; Blender cycles eeve export preset - inverser la map normal
 * &amp;lbrack ; Content&amp;rbrack ; Correction du problème des images volumineuses avec Image vers Matériau (optimisé par l’IA)
-* crash &lbrack;Application&rbrack; lors de la sélection de « Sauvegarder et redémarrer » sur erreur de base de données
+* crash &amp;lbrack;Application&amp;rbrack; lors de la sélection de « Sauvegarder et redémarrer » sur erreur de base de données
 * crash de &amp;lbrack ;Application&amp;rbrack ; lorsque vous cliquez rapidement sur la même ressource
 * &amp;lbrack ; Application&amp;rbrack ; crashs rares en sortie
 * crash de &amp;lbrack ;Application&amp;rbrack ; lors de l&#39;abandon de fichiers sur l&#39;écran d&#39;accueil
@@ -1903,7 +2016,7 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 * &amp;lbrack ; Application&amp;rbrack ; Rare crash lors du basculement rapide du fichier de rendu
 * &amp;lbrack ; Application&amp;rbrack ; Se bloque lors de la fermeture pendant le calcul d&#39;une ressource
 * &amp;lbrack ;Application&amp;rbrack ; Rare crash au démarrage sous macos
-* &lbrack;Application&amp;rbrack ; bloqué lors de la fermeture de l&#39;application peu après le démarrage
+* &amp;lbrack;Application&amp;rbrack ; bloqué lors de la fermeture de l&#39;application peu après le démarrage
 * &amp;lbrack ;Rendu&amp;rbrack ; La vue 3D scintille parfois
 * Le sélecteur de couleurs et les widgets de générateur aléatoire de l’&amp;ibrack ;UI&amp;rbrack ; ne sont pas alignés avec le reste des réglages
 * &amp;lbrack ;Rendu&amp;rbrack ; Affichage d&#39;un temps de calcul incorrect
@@ -1985,11 +2098,11 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 * &amp;lbrack ; Layers&amp;rbrack ; Désactiver le bouton « Supprimer le calque » lorsqu&#39;aucun calque n&#39;est sélectionné
 * &amp;lbrack ; Layers&amp;rbrack ; Crash lors du chargement d&#39;une ressource contenant un patch de Clone
 * &amp;lbrack ; Layers&amp;rbrack ; Normal aux crashs de filtre Heights sous MacOs
-* crash &lbrack;Application&amp;rbrack ; lors du chargement des maps d&#39;environnement aller-retour
+* crash &amp;lbrack;Application&amp;rbrack ; lors du chargement des maps d&#39;environnement aller-retour
 * &amp;lbrack ;Application&amp;rbrack ; Problèmes de performances lorsque le pilote de la tablette graphique est installé
 * &amp;lbrack ;Application&amp;rbrack ; Les fichiers EXR 32 bits importés sont noirs
 * crashs de &amp;lbrack ;Application&amp;rbrack ; lors du chargement et du déchargement d&#39;actifs
-* &lbrack;Application&amp;rbrack ; Crash lors du passage de l&#39;exploration à la création
+* &amp;lbrack;Application&amp;rbrack ; Crash lors du passage de l&#39;exploration à la création
 * &amp;lbrack ;Application&amp;rbrack ; La collection cible lors de l&#39;enregistrement d&#39;un matériau ne provient pas du projet en cours
 * &amp;lbrack ; Application&amp;rbrack ; Corriger la sauvegarde et le redémarrage
 * &amp;lbrack ;Image Import&amp;rbrack ; Importer correctement les images en niveaux de gris
@@ -2047,8 +2160,8 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 * &amp;lbrack ;Project&amp;rbrack ; Corriger un crash lors de l&#39;importation du même projet deux fois
 * &amp;lbrack ;Project&amp;rbrack ; Corriger un crash lors de l&#39;importation de projets
 * Les filtres &amp;lbrack ; Resources&amp;rbrack ; personnalisés importés dans les versions précédentes fonctionnent
-* &lbrack;Resources&amp;rbrack ; Les Matériaux portant le même nom ne s&#39;effacent plus
-* crash &lbrack;Resources&rbrack; lors de la liaison d&#39;un dossier local
+* &amp;lbrack;Resources&amp;rbrack ; Les Matériaux portant le même nom ne s&#39;effacent plus
+* crash &amp;lbrack;Resources&amp;rbrack; lors de la liaison d&#39;un dossier local
 * &amp;lbrack ; Resources&amp;rbrack ; Matériaux pour démarrer les dossiers créés par l&#39;utilisateur ne sont plus supprimés après un redémarrage
 * &amp;lbrack ;Inspire&amp;rbrack ; Corriger la zone de dépôt du matériau/de la collection et ajouter un message d&#39;avertissement si vous utilisez un matériau non enregistré
 
@@ -2106,7 +2219,7 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 
 * &amp;lbrack ;Project&amp;rbrack ; Crash lors de l&#39;importation du même projet deux fois
 * &amp;lbrack ;Project&amp;rbrack ; crash fixe lors de l&#39;importation et de l&#39;ouverture de projets à plusieurs reprises
-* crash &lbrack;Application&amp;rbrack ; lors du chargement d&#39;un matériau sans nom
+* crash &amp;lbrack;Application&amp;rbrack ; lors du chargement d&#39;un matériau sans nom
 * &amp;lbrack ; Application&amp;rbrack ; Reconnaître les fichiers manquants lors de leur réimportation
 * &amp;lbrack ;Application&amp;rbrack ; Corriger le crash aléatoire à l&#39;arrêt
 * &amp;lbrack ;Application&amp;rbrack ; Correction d&#39;un crash rare lors du déchargement d&#39;un matériau dans Créer
@@ -2332,7 +2445,7 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 * &amp;lbrack ; File Menu&amp;rbrack ; Integration of a file Menu
 * &amp;lbrack ;File Menu&amp;rbrack ; Accédez aux commandes du projet à partir de l&#39;onglet Fichier et de l&#39;enregistrement de la pile de calques
 * &amp;lbrack ; File Menu&amp;rbrack ; Accédez aux commandes Annuler et Rétablir à partir de l&#39;onglet Edition
-* &lbrack;Menu Fichier&amp;rbrack ; Le menu d&#39;aide précédent a été déplacé dans le menu Fichier sous l&#39;onglet Aide
+* &amp;lbrack;Menu Fichier&amp;rbrack ; Le menu d&#39;aide précédent a été déplacé dans le menu Fichier sous l&#39;onglet Aide
 * &amp;lbrack ; Layers&amp;rbrack ; Nouvelle architecture de la pile de calques
 * &amp;lbrack ; Layers&amp;rbrack ; Nouvelle interface utilisateur de la pile de calques
 * &amp;lbrack ; Layers&amp;rbrack ; Sélectionnez le mode de fusion directement dans la barre d&#39;outils
@@ -2342,7 +2455,7 @@ crash [Calques] lors de l’ajout d’une image au masque embossage
 * &amp;lbrack ; Viewport&amp;rbrack ; Contrôle du champ de vision de caméra
 * &amp;lbrack ; Viewport&amp;rbrack ; Possibilité de basculer entre la caméra orthographique ou perspective
 * &amp;lbrack ; Viewport&amp;rbrack ; Affiche la résolution et les informations de nombre de bits par pixel pour chaque canal
-* &lbrack;Resources&amp;rbrack ; Matériaux de base ouverts par défaut
+* &amp;lbrack;Resources&amp;rbrack ; Matériaux de base ouverts par défaut
 * &amp;lbrack ; Cache&amp;rbrack ; Localisez le dossier de cache de vos vignettes
 * &amp;lbrack ;Cache&amp;rbrack ; Recherchez votre dossier de cache de rendu
 * &amp;lbrack ; Panneaux&amp;rbrack ; Le panneau Paramètres de Matériau est temporairement masqué
