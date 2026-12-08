@@ -3,7 +3,7 @@ user-guide-title: Substance 3D Sampler
 breadcrumb-title: Substance 3D Sampler
 user-guide-description: Substance 3D Sampler
 flush-attempt: please work?
-source-git-commit: ed33c51f309bd924c182a5cb6b420b03c0f60f91
+source-git-commit: 35da2f5756b0bb2ec01fb744ec328a15e12f19e1
 workflow-type: tm+mt
 source-wordcount: '623'
 ht-degree: 16%
@@ -114,7 +114,7 @@ ht-degree: 16%
     + [Génération de canaux](/help/filters/tools/channels-generation.md)
     + [Commutateur de canal](/help/filters/tools/channel-switch.md)
     + [Tampon clone](/help/filters/tools/clone-stamp.md)
-    + {hide-from-toc}[Remplissage d’après le contenu](/help/filters/tools/content-aware-fill.md)
+    + [Remplissage d’après le contenu](/help/filters/tools/content-aware-fill.md)
     + [Outil Recadrage](/help/filters/tools/crop-tool.md)
     + [Delight - Optimisé par l’IA](/help/filters/tools/delight-ai-powered.md)
     + [Height à AO](/help/filters/tools/height-to-ao.md)
@@ -128,7 +128,7 @@ ht-degree: 16%
     + [Transforme de perspective](/help/filters/tools/perspective-correction.md)
     + [Répétition](/help/filters/tools/tiling.md)
     + [Transformation](/help/filters/tools/transform.md)
-    + {hide-from-toc}[Déformation de Peinture](/help/filters/tools/paint-warp.md)
+    + [déformation de peinture](/help/filters/tools/paint-warp.md)
     + [Chaîne](/help/filters/tools/warp.md)
     + [Transforme de déformation](/help/filters/tools/warp-transform.md)
     + [Upscale](/help/filters/tools/upscale.md)
