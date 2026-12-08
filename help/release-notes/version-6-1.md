@@ -1,8 +1,8 @@
 ---
 description: Consultez les notes de mise à jour de Substance 3D Sampler version 6.1 pour en savoir plus sur les nouvelles fonctionnalités, les améliorations et les améliorations de workflow.
 title: Version 6.1
-hold: true
-source-git-commit: c2edde227b7c2220f21c20e865f5d8291c3b7a62
+hold: false
+source-git-commit: 19e596468a9144ad032ba2a488487fd4582ee5e0
 workflow-type: tm+mt
 source-wordcount: '1406'
 ht-degree: 0%
@@ -22,7 +22,7 @@ Les principales nouveautés sont les suivantes :
 
 Bénéficiez d’une expérience plus rapide et plus réactive dans Sampler. Le nouveau **mode Performances** réunit tous les paramètres susceptibles de ralentir votre workflow : les limites de résolution, les ombres, la qualité du displacement et le traçage de chemin. Désactivez les fonctionnalités dont vous n’avez pas besoin pour améliorer les performances et la réactivité.
 
-Plus d&#39;informations [*ici*](https://www.adobe.com/go/substance-3d-sampler-6.1-performance-mode_fr)
+Plus d&#39;informations [*ici*](https://www.adobe.com/go/substance-3d-sampler-6.1-performance-mode)
 
 ![](../assets/v6.1/6_1-Performance_Mode.png)
 
@@ -30,13 +30,13 @@ Plus d&#39;informations [*ici*](https://www.adobe.com/go/substance-3d-sampler-6.
 
 Si votre matériel est inférieur à la [spécification minimale](../getting-started/system-requirements.md), Sampler s&#39;ajuste désormais automatiquement pour assurer la stabilité. Les fonctions les plus susceptibles de ralentir les choses ou de provoquer un crash sont automatiquement désactivées.
 
-Plus d&#39;informations [*ici*](https://www.adobe.com/go/substance-3d-sampler-6.1-low-specs-mode_fr)
+Plus d&#39;informations [*ici*](https://www.adobe.com/go/substance-3d-sampler-6.1-low-specs-mode)
 
 ![](../assets/v6.1/6_1-Checked.png)
 
 ## Notes de mise à jour V6.1
 
-*(sortie : 19 novembre 2026)*
+*(Publié Le 8 Décembre 2026)*
 
 ## Ajouté
 
