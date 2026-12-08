@@ -1,8 +1,7 @@
 ---
 description: Apprenez à utiliser le mode Performances de Substance 3D Sampler pour améliorer les performances, ou même à exécuter Sampler sur des ordinateurs dont la configuration système est inférieure à la configuration minimale requise.
 title: Mode Performances
-hold: true
-source-git-commit: ce1229a1dfc9f6c8871c524b54a0641bdde19ee7
+source-git-commit: 69d23469c45aa42ef42ee767b4aa5f88f4b24d1c
 workflow-type: tm+mt
 source-wordcount: '326'
 ht-degree: 1%
